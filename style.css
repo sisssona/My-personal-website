@@ -24,7 +24,6 @@ body {
     position: relative;
     padding-top: 50px;
     padding-bottom: 50px;
-    min-height: 100vh;
     color: #253d5b;
 }
 
@@ -40,6 +39,7 @@ body {
     justify-content: center;
     align-items: center;
     margin-top: 10px;
+    margin-bottom: 10px;
 }
 
 .top-row, .bottom-row {
@@ -49,6 +49,10 @@ body {
     padding-bottom: 5px;
 }
 
+
+.bottom-row {
+    padding-bottom: 0;
+}
 
 .middle-row {
     display: grid;
