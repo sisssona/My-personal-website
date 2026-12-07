@@ -15,7 +15,7 @@ body {
     padding: 0;
 }
 
-.hero-secton {
+.hero-section {
     font-family: 'Caveat', cursive;
     font-optical-sizing: auto;
     font-weight: 600;
@@ -24,8 +24,15 @@ body {
     position: relative;
     padding-top: 50px;
     padding-bottom: 50px;
-    height: 100vh;
-  
+    min-height: 100vh;
+    color: #253d5b;
+}
+
+.images-around-the-text img {
+    display: block;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
 }
 
 .images-around-the-text {
@@ -165,8 +172,3 @@ P {
     }
 
 }
-
-
-
-
-
